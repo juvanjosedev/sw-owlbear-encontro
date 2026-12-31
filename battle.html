@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Batalha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700;800&family=Grenze:wght@500;600;700;800&family=Spectral:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@700;900&display=swap">
+  <link rel="stylesheet" href="battle.css">
+</head>
+<body>
+  <!-- transição de encontro: pisca e estilhaça o mapa -->
+  <canvas id="shatter" aria-hidden="true"></canvas>
+  <div id="flash" aria-hidden="true"></div>
+
+  <main id="battle" class="hidden" aria-live="polite">
+    <div id="stage">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div id="ground" aria-hidden="true"></div>
+      <div id="field"></div>
+      <div id="scan" aria-hidden="true"></div>
+    </div>
+
+    <header id="top">
+      <div id="banner" class="win"></div>
+      <div id="order" aria-label="Ordem dos turnos"></div>
+      <div id="gmbar"></div>
+    </header>
+    <div id="msg" class="win" role="status"></div>
+
+    <footer id="hud">
+      <section class="win" id="foes" aria-label="Inimigos"></section>
+      <section class="win" id="cmd" aria-label="Comandos"></section>
+      <section class="win" id="party" aria-label="Grupo"></section>
+    </footer>
+
+    <div id="hist" class="hidden" role="dialog" aria-label="Histórico da batalha">
+      <div class="win box"><header><h2>HISTÓRICO</h2><button class="gbtn" data-hist="close">Fechar</button></header><ol id="histlist"></ol></div>
+    </div>
+    <div id="end" class="hidden"></div>
+  </main>
+  <script type="module" src="battle.js"></script>
+</body>
+</html>
