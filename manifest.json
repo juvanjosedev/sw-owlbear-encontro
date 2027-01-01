@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "Mesa Viva",
-  "description": "Batalhas em turnos no estilo dos RPGs antigos: a tela pisca, o campo de batalha aparece e o grupo enfrenta os inimigos. Regras de Sword World 2.5 ou genéricas.",
+  "description": "Batalhas em turnos no estilo dos RPGs antigos, com regras de Sword World 2.5 ou genéricas.",
   "icon": "/sw-owlbear-encontro/logo.png",
   "action": {
     "title": "Encontro",
